@@ -1,0 +1,65 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+}
+.Bigwrapper{
+    display:flex;
+}
+
+/* Sidebar slides from LEFT now */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 0; /* hidden by default */
+  height: 100vh;
+  background: #111;
+  color: white;
+  overflow: hidden;
+  transition: width 0.4s ease;
+  z-index: 1;
+}
+
+/* Sidebar menu */
+.menu {
+  list-style: none;
+  padding: 0;
+  margin: 60px 0 0 0;
+}
+
+.menu li {
+  display: flex;
+  align-items: center;
+  padding: 15px;
+  border-bottom: 1px solid #333;
+  transition: background 0.3s;
+}
+
+.menu li:hover {
+  background: #444;
+}
+
+.menu i {
+  margin-right: 15px;
+  font-size: 20px;
+}
+
+/* Toggle button fixed on LEFT side */
+.toggle-btn {
+  position: fixed;
+  top: 15px;
+  left: 15px;
+  background: #222;
+  color: white;
+  padding: 10px 14px;
+  cursor: pointer;
+  font-size: 24px;
+  border-radius: 4px;
+  z-index: 2; /* always above sidebar */
+  transition: transform 0.3s ease;
+}
+
+.toggle-btn:hover {
+  transform: scale(1.1);
+}
